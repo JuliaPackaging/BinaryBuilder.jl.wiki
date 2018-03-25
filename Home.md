@@ -2,6 +2,30 @@ Welcome to the BinaryBuilder.jl wiki!
 
 We don't store documentation here.  But in-progress and abandoned builds can be written up here so that future users that want to give a shot at building a particularly stubborn piece of software can perhaps start at a point farther along than the last person started.
 
-If you have struggled to build a piece of software and are about to give it a rest, create a new page on this Wiki, describe what you've done and what doesn't work yet, and someone else may be able to pick it up and push it past the finish line.  Also, for your inspiration, here is an incomplete list of builder repositories:
+If you have struggled to build a piece of software and are about to give it a rest, create a new page on this Wiki, describe what you've done and what doesn't work yet, and someone else may be able to pick it up and push it past the finish line.
 
-List of Builder repositories:
+And now, for your inspiration, here is an incomplete list of builder repositories in no particular order, and which may have incomplete platform support:
+
+### List of Builder repositories:
+
+* [Ipopt](https://github.com/staticfloat/IpoptBuilder)
+
+* [Ogg](https://github.com/staticfloat/OggBuilder)
+
+* [Pixman](https://github.com/staticfloat/PixmanBuilder)
+
+* [Zlib](https://github.com/staticfloat/ZlibBuilder)
+
+* [Nettle](https://github.com/staticfloat/NettleBuilder)
+
+* [Glib](https://github.com/staticfloat/GlibBuilder)
+
+* [Openlibm](https://github.com/staticfloat/OpenlibmBuilder)
+
+* [libffi](https://github.com/staticfloat/libffiBuilder)
+
+* [Gettext](https://github.com/staticfloat/GettextBuilder)
+
+* [PCRE](https://github.com/staticfloat/PcreBuilder)
+
+* [Qemu](https://github.com/Keno/QemuBuilder)
