@@ -29,3 +29,17 @@ And now, for your inspiration, here is an incomplete list of builder repositorie
 * [PCRE](https://github.com/staticfloat/PcreBuilder)
 
 * [Qemu](https://github.com/Keno/QemuBuilder)
+
+* [Snappy](https://github.com/davidanthoff/SnappyBuilder)
+
+* [IConv](https://github.com/davidanthoff/IConvBuilder)
+
+* [ReadStat](https://github.com/davidanthoff/ReadStatBuilder)
+
+* [Snowball](https://github.com/aviks/SnowballBuilder)
+
+* [Gumbo](https://github.com/aviks/GumboBuilder)
+
+* [GEOS](https://github.com/JuliaGeo/GEOSBuilder)
+
+* [PROJ](https://github.com/JuliaGeo/PROJBuilder)
