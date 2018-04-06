@@ -43,3 +43,7 @@ And now, for your inspiration, here is an incomplete list of builder repositorie
 * [GEOS](https://github.com/JuliaGeo/GEOSBuilder)
 
 * [PROJ](https://github.com/JuliaGeo/PROJBuilder)
+
+* [FreeType2](https://github.com/Gnimuc/FreeTypeBuilder)
+
+* [LBFGSB](https://github.com/Gnimuc/L-BFGS-B-Builder)
