@@ -44,6 +44,8 @@ And now, for your inspiration, here is an incomplete list of builder repositorie
 
 * [PROJ](https://github.com/JuliaGeo/PROJBuilder)
 
+* [GDAL](https://github.com/visr/GDALBuilder)
+
 * [FreeType2](https://github.com/Gnimuc/FreeTypeBuilder)
 
 * [LBFGSB](https://github.com/Gnimuc/L-BFGS-B-Builder)
