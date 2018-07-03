@@ -14,7 +14,7 @@ And now, for your inspiration, here is an incomplete list of builder repositorie
 
 * [Pixman](https://github.com/staticfloat/PixmanBuilder)
 
-* [Zlib](https://github.com/staticfloat/ZlibBuilder)
+* [Zlib](https://github.com/bicycle1885/ZlibBuilder)
 
 * [Nettle](https://github.com/staticfloat/NettleBuilder)
 
