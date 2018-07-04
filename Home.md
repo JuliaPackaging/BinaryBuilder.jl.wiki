@@ -16,6 +16,8 @@ And now, for your inspiration, here is an incomplete list of builder repositorie
 
 * [Zlib](https://github.com/bicycle1885/ZlibBuilder)
 
+* [XML2](https://github.com/bicycle1885/XML2Builder)
+
 * [Nettle](https://github.com/staticfloat/NettleBuilder)
 
 * [Glib](https://github.com/staticfloat/GlibBuilder)
