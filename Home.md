@@ -22,7 +22,17 @@ And now, for your inspiration, here is an incomplete list of builder repositorie
 
 * [Glib](https://github.com/staticfloat/GlibBuilder)
 
-* [Openlibm](https://github.com/staticfloat/OpenlibmBuilder)
+* [Openlibm](https://github.com/JuliaMath/OpenlibmBuilder)
+
+* [OpenSpecFun](https://github.com/JuliaMath/OpenspecfunBuilder)
+
+* [FFTW](https://github.com/JuliaMath/FFTWBuilder)
+
+* [OpenBLAS](https://github.com/JuliaLinearAlgebra/OpenBLASBuilder)
+
+* [ARPACK](https://github.com/JuliaLinearAlgebra/ArpackBuilder)
+
+* [Rmath](https://github.com/JuliaStats/RmathBuilder)
 
 * [libffi](https://github.com/staticfloat/libffiBuilder)
 
