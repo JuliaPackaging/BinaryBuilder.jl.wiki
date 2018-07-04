@@ -63,3 +63,9 @@ And now, for your inspiration, here is an incomplete list of builder repositorie
 * [LBFGSB](https://github.com/Gnimuc/L-BFGS-B-Builder)
 
 * [LibPNG](https://github.com/SimonDanisch/LibpngBuilder)
+
+* [LibJPEG](https://github.com/SimonDanisch/LibJPEGBuilder)
+
+* [EarCut](https://github.com/SimonDanisch/EarCutBuilder)
+
+* [Clipper](https://github.com/SimonDanisch/ClipperBuilder)
