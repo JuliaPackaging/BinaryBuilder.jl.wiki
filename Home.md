@@ -22,6 +22,8 @@ And now, for your inspiration, here is an incomplete list of builder repositorie
 
 * [Glib](https://github.com/staticfloat/GlibBuilder)
 
+* [LLVM](https://github.com/staticfloat/LLVMBuilder)
+
 * [Openlibm](https://github.com/JuliaMath/OpenlibmBuilder)
 
 * [OpenSpecFun](https://github.com/JuliaMath/OpenspecfunBuilder)
